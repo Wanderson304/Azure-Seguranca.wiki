@@ -5,5 +5,5 @@
 **Outros**
 
 [Azure Network Security: Introduction to Web Application Firewall (WAF)](https://www.youtube.com/watch?v=A8vwCqRLyHk) <br>
-[]() <br>
+[Add a WAF to Azure App Service step-by-step, click-by-click with whiteboard descriptions](https://www.youtube.com/watch?v=y2gMdKjxTbY) <br>
 []() <br>
