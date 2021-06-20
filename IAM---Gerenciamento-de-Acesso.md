@@ -21,3 +21,4 @@
 **Outros**
 
 [Adicionar ou remover atribuições de função do Azure usando o portal do Azure](https://docs.microsoft.com/pt-br/azure/role-based-access-control/role-assignments-portal) <br>
+[Etapas para implantar o AD FS no Azure](https://docs.microsoft.com/pt-br/windows-server/identity/ad-fs/deployment/how-to-connect-fed-azure-adfs) <br>
