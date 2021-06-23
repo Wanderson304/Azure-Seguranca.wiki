@@ -2,6 +2,13 @@
 
 [Doc Web Application Firewall](https://docs.microsoft.com/pt-br/azure/web-application-firewall/ag/ag-overview) <br>
 
+[Quintas da TI: Azure Web Application Firewall](https://www.youtube.com/watch?v=P_IJpyIRtOo&list=PLcdGKKrg_Qo7-UDXoy092Uf1plVAkQ3EE) <br>
+[[AULA] Como proteger Aplicações Web com Web Application Firewall (WAF) no Azure](https://www.youtube.com/watch?v=3sYhBLCRdY4) <br>
+[01 - Azure Application Gateway - TFTEC 2021](https://www.youtube.com/watch?v=YGgcqJKGoP0) <br>
+[]() <br>
+[]() <br>
+[]() <br>
+
 **Outros**
 
 [Azure Network Security: Introduction to Web Application Firewall (WAF)](https://www.youtube.com/watch?v=A8vwCqRLyHk) <br>
