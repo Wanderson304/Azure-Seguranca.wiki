@@ -7,3 +7,5 @@
 
 **Outros**
 
+[Exportar certificado .pfx com senha, do Azure](https://www.ssl.com/pt/como/gerar-csr-install-certificate-microsoft-azure-key-vault/) <br>
+
