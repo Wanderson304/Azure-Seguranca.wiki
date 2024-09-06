@@ -8,6 +8,7 @@
 [Azure Defender for Azure Security Center │ Cloud Maker │Skill Me UP Academy](https://www.youtube.com/watch?v=gCDRnaDWVAw) <br>
 [Gestão de Vulnerabilidades com Azure Defender e Security, Azure Functions - 25.08.2021](https://www.youtube.com/watch?v=cEvzhjICu3A) <br>
 [Protegendo seu Azure SQL com Azure Defender e Sentinel](https://www.youtube.com/watch?v=PSie0-lOytg) <br>
+[Microsoft Ignite: Protect Everything Challenge](https://learn.microsoft.com/en-us/users/cloudskillschallenge/collections/w2gkho113y7w?WT.mc_id=cloudskillschallenge_7a06394f-6963-44b8-b21c-807c0079fe38) <br>
 [Segurança para industria com Azure Defender for IOT](https://www.youtube.com/watch?v=9pCX7mBPg78) <br>
 [DevOps para Dados, Azure Security Center e Defender - 26.05.2021](https://www.youtube.com/watch?v=bvYaaGX1OIY) <br>
 [Demystifying Azure Defender Once and for All | Azure Security Center webinar](https://www.youtube.com/watch?v=1_49cUnWRjs) <br>
