@@ -7,6 +7,7 @@
 [01 - Azure Application Gateway - TFTEC 2021](https://www.youtube.com/watch?v=YGgcqJKGoP0) <br>
 [[LIVE] Como proteger Aplicações Web na nuvem com WAF](https://www.youtube.com/watch?v=ewzaKrB0at4) <br>
 [Azure Web Application Firewall (WAF) | AULA COMPLETA](https://www.youtube.com/watch?v=p50ABGpFxhg) <br>
+[Azure Implementando WAF e Simulando Ataques](https://www.youtube.com/watch?v=XoInWriIq9U) <br>
 
 **Outros**
 
